@@ -1,8 +1,14 @@
 {
   "$schema": "https://developers.cloudflare.com/workers/wrangler/config-schema.json",
-  "name": "prabin-neupane-portfolio",
+  "name": "prabin-portfolio",
   "compatibility_date": "2026-12-14",
   "assets": {
     "directory": "./public"
-  }
+  },
+  "routes": [
+    {
+      "pattern": "prabinneupane.info.np",
+      "custom_domain": true
+    }
+  ]
 }
